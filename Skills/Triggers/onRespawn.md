@@ -1,0 +1,6 @@
+## Description
+Executes the skill when the player holding or equipping the item respawns
+
+
+## Implementations
+- [MythicRPG](/../../../mythicrpg/-/wikis/Skills/Triggers/onRespawn)
